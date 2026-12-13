@@ -15,7 +15,7 @@
     "classnames": "^2.5.1",
     "country-code-emoji": "^2.3.0",
     "date-fns": "^4.4.0",
-    "gt-react": "^11.4.24",
+    "gt-react": "^11.4.26",
     "http-status-codes": "^2.3.0",
     "luxon": "^3.7.2",
     "ramda": "^0.32.0",
