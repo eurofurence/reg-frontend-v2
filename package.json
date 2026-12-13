@@ -10,7 +10,7 @@
     "@tanstack/react-query-persist-client": "^5.108.4",
     "@tanstack/react-router": "^1.170.46",
     "@tanstack/react-router-devtools": "^1.167.4",
-    "@tanstack/router-plugin": "^1.170.0",
+    "@tanstack/router-plugin": "^1.170.1",
     "change-case": "^5.4.4",
     "classnames": "^2.5.1",
     "country-code-emoji": "^2.3.0",
